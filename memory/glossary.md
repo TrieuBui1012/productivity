@@ -3,14 +3,17 @@
 ## Companies & orgs
 | Term | Meaning | Notes |
 |------|---------|-------|
-| VT | Main employer — Data Platform team | Likely Viettel Network (plan mentions "Viettel Network, Calspace" as jobs to resign from). To confirm. |
-| Calspace | Part-time employer — AWS DevOps Intern | |
+| VT | Main employer — Data Platform team | Always refer to it as "VT"; don't expand. |
+| Calspace | Part-time employer — AWS DevOps Intern | 1–2 AWS infrastructure tasks/week |
 | HaUI | ĐH Công nghiệp Hà Nội (Hanoi University of Industry) | Triệu's bachelor's university; 140 TC / 8 semesters |
 
 ## VT / Data Platform
 | Term | Meaning |
 |------|---------|
-| NIAM | Required account to access VT systems. Expansion TBD. Triệu's request is pending. |
+| NIAM | Required account to access VT systems. Triệu's request is pending; he'll say when ready. |
+| DE / DE lead | Data Engineering / Data Engineering team lead |
+| Prometheus + Grafana | Metrics & alerting / dashboards |
+| ELK | Elasticsearch + Logstash + Kibana — logging stack |
 | lab / lab cluster | Test environment; changes go here first |
 | prod | Production servers |
 | Isilon / Isilon zone | Dell PowerScale (Isilon) NAS; "zone" = access zone |

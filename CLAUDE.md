@@ -1,7 +1,7 @@
 # Memory
 
 ## Me
-Bùi Quốc Triệu — Data Platform Engineer at **VT** (main job, 8:00–17:30). Deploys, operates and maintains the company's Data Platform.
+Bùi Quốc Triệu — Data Platform Engineer at **VT** (main job, 8:00–17:30). Deploys, operates and maintains the company's Data Platform. **Infrastructure lead** on the team.
 Also part-time **AWS DevOps Intern at Calspace**. Planning a German M.Sc. (Data) for WS 2028/29.
 
 ## Current constraints
@@ -11,13 +11,15 @@ Also part-time **AWS DevOps Intern at Calspace**. Planning a German M.Sc. (Data)
 ## People
 | Who | Role |
 |-----|------|
-| _(colleague)_ | VT colleague whose computer Triệu borrows for after-hours system work — name TBD |
+| **DE lead** | Data Engineering lead at VT (Triệu leads the infrastructure side) |
+| _(colleague)_ | VT colleague whose computer Triệu borrows for after-hours system work |
 
 ## Terms
 | Term | Meaning |
 |------|---------|
-| VT | Main employer (Data Platform team) — likely Viettel Network, to confirm |
-| NIAM | Mandatory account/access system for working on VT systems (expansion TBD) |
+| VT | Main employer (Data Platform team). Always just "VT" — don't expand |
+| NIAM | Account required to work on VT systems. Pending — Triệu will say when it's ready |
+| DE | Data Engineering |
 | Isilon zone | Dell PowerScale (Isilon) storage access zone |
 | lab / prod | Lab cluster (test first) vs production servers |
 | APS | Akademische Prüfstelle — German embassy credential check, required for visa/uni |
@@ -32,10 +34,12 @@ Also part-time **AWS DevOps Intern at Calspace**. Planning a German M.Sc. (Data)
 ## Projects
 | Name | What |
 |------|------|
-| **VT Data Platform** | NiFi, Kafka, StarRocks, Elasticsearch, Harbor on lab + prod; Isilon storage |
-| **Calspace** | Part-time AWS DevOps internship |
+| **VT Data Platform** | NiFi, Kafka, StarRocks, Elasticsearch, Harbor on lab + prod; Isilon storage; monitoring Prometheus + Grafana, logs ELK |
+| **Calspace** | Part-time AWS DevOps internship — 1–2 AWS infrastructure tasks/week |
 | **Du học Đức 2028** | Plan to start M.Sc. Data in Germany, WS 2028/29. Plan page: https://claude.ai/artifact/Ky4jzR34BjpiDnuGY3M3Si |
 
 ## Preferences
 - Writes in English for work; study plan is in Vietnamese.
+- Refer to the employer only as "VT".
+- Only the "Du học Đức 2028" plan page matters — ignore other study-abroad docs.
 - Tasks live in TASKS.md (sections per area: VT / Du học / Calspace).

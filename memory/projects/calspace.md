@@ -1,6 +1,5 @@
 # Calspace — AWS DevOps Internship
 
 Part-time role. Triệu works as AWS DevOps Intern.
-
-## Open questions
-- Current tasks, hours/week, manager/mentor
+- Load: ~1–2 tasks per week
+- Area: AWS infrastructure

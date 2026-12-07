@@ -2,7 +2,7 @@
 
 **Goal:** Start an English-taught M.Sc. in Data in Germany, **WS 2028/29** (~Oct 2028), mainly at tuition-free universities. Afterwards: Data Engineer job → Blue Card → permanent residence.
 **Plan page (source of truth):** https://claude.ai/artifact/Ky4jzR34BjpiDnuGY3M3Si (artifact "Du học Đức 2028", roadmap with L-IDs and tick-off progress)
-**Related:** Claude Doc "Kế hoạch du học thạc sĩ Đức – Data & Tài chính (2 người)" — older / 2-person variant (to confirm)
+**Note:** Only this plan page matters; ignore other study-abroad docs.
 
 ## Constraints
 - 10 h/week self-study (raised from 5 on 21/11/2026 to fit GRE)
