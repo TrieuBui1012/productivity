@@ -1,7 +1,7 @@
 # Memory
 
 ## Me
-Bùi Quốc Triệu — Data Platform Engineer at **VT** (main job, 8:00–17:30). Deploys, operates and maintains the company's Data Platform. **Infrastructure lead** on the team.
+Bùi Quốc Triệu — Data Platform Engineer at **VT** (main job, 8:00–17:30, lunch 11:45–13:30). Deploys, operates and maintains the company's Data Platform. **Infrastructure lead** on the team.
 Also part-time **AWS DevOps Intern at Calspace**. Planning a German M.Sc. (Data) for WS 2028/29.
 
 ## Current constraints
@@ -43,3 +43,4 @@ Also part-time **AWS DevOps Intern at Calspace**. Planning a German M.Sc. (Data)
 - Refer to the employer only as "VT".
 - Only the "Du học Đức 2028" plan page matters — ignore other study-abroad docs.
 - Tasks live in TASKS.md (sections per area: VT / Du học / Calspace).
+- Claude is PA for Google Calendar: add/move blocks, then report. Borrowed-PC VT work is ad hoc — ask daily. Study late evenings + weekends. → memory/context/schedule.md
